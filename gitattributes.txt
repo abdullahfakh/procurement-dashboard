@@ -1,0 +1,6 @@
+# Treat Power BI files as binary to prevent git from trying to diff them
+*.pbix binary
+
+# Ensure consistent line endings for text files
+*.md text eol=lf
+*.txt text eol=lf
